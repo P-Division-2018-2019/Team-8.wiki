@@ -22,17 +22,12 @@
 ### But we have selected Arduino-controlled-robotic-jalatarang as our project.
 
 |SI| Components used| working principle         | links          | 
-|-|---------------- |---------------------------|------          |                
+|-|----------------|---------------------------|------          |                
 |1 |servo motor     |generate rotational force  |                |
-|2 |Arduino mega    |creates interactive objects|                |
+|2 |Arduino Board   |creates interactive objects|                |
 |3 |battery         |source of energy           |                |
 |4 |ceramic bow     |source of sound            |                |
 |5 |drum sticks     |used to produce sound      |                |
-|6 |Gear motor x1   |                           |                |
-|7 |Bread boards    |Distribution of current    |                |                      
-|8 |Jumper wires    |Transfers current and has connector pins at both ends           |               |                
-|9 |LEDs            |Produces light                           |                |
-|10|switches        |                           |                |
-|11|semi circle rack and pinion set |           |                |
+
 
 
