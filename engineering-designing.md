@@ -23,7 +23,7 @@
 
 |SI| Components used| working principle         | links          | 
 |-|----------------|---------------------------|------          |                
-|1 |servo motor     |generate rotational force  |                |
+|1 |servo motor     |generate rotational force  | https://www.youtube.com/watch?v=ditS0a28Sko               |
 |2 |Arduino Board   |creates interactive objects|                |
 |3 |battery         |source of energy           |                |
 |4 |ceramic bow     |source of sound            |                |
