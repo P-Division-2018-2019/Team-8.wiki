@@ -28,7 +28,7 @@
 |3 |battery         |source of energy           |                |
 |4 |ceramic bow     |source of sound            |                |
 |5 |drum sticks     |used to produce sound      |                |
-|6 |jumper wire     |carry the current          |                |
+|6 |jumper wire     |carry the current          | https://youtu.be/ver-Av8vr1Q               |
 |7 |bread board     |distribution of charge     | https://youtu.be/2G_3oeC2QGY               |
 
 [video 1](https://www.youtube.com/watch?v=ditS0a28Sko)
