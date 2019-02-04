@@ -24,7 +24,7 @@
 |SI| Components used| working principle         | links          | 
 |-|----------------|---------------------------|------          |                
 |1 |servo motor     |generate rotational force  | https://www.youtube.com/watch?v=ditS0a28Sko               |
-|2 |Arduino Board   |creates interactive objects|                |
+|2 |Arduino Board   |creates interactive objects|    https://youtu.be/CqrQmQqpHXc            |
 |3 |battery         |source of energy           |                |
 |4 |ceramic bow     |source of sound            |                |
 |5 |drum sticks     |used to produce sound      |                |
