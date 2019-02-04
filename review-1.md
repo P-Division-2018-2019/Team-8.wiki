@@ -2,83 +2,22 @@
 2)Clients:Exploration faucalty
 Need statement: “MUSICAL BOT”
 Template for problem solving:
-    SI	   QUESTIONS	ANSWERS	  OBJECTIVES	 CONSTRAINT	 FUNCTIONS
-       1	What kind of tune it can produce?	It produces melodies tune.	
-*********	
-**********	
-    YES
-					
-2	How much the bot should cost?	Its cost should be less than 5,000/-	
-********	
-    YES	
-*********
-3	How much instrument it can play ?	
-Only one	
-********	
-     YES	
-**********
-4	How should  the bot operate?	Works on program commands.	
-*******	
-*********	
-YES
-5	What are the features expected?	The bot is movable and capable of producing tune .	
-  ********	
-*********	
-YES
-6	What are the materials to be used?	Its parts should be reusable and rust resistant.	
-    YES	
 
-********	
-
-********
-7	Is the bot portable?	 It is  portable.	
-   YES	
-********	
-*********
-8	From which source the bot will work on?	 A bot will work on the ac power supply	
-
-    YES	
-
-**********	
-
-*********
-9	What should be the size of the bot?	
-The size is length around 60cm
-Breadth 40cm 
-Height is about 40cm
-	
-*******	
-   YES	
-********
-        10	How is the working of robot?	Robot is totally automated	
-
-
-********	
-
-
-********	
-
-
-YES
-					
-  11	What is the weight of the bot?	 Its around 500 grams.	
-******	
-  YES	
-*******
- 12	For how long it can play music tunes?	
-Maximum upto 2 min	
-********	
-YES	
-********
-
-13
-	How many songs it can play?
-	System dependent
-	
-******	
-******	
- YES
-
+|SI|	   QUESTIONS                      | ANSWERS                                    | OBJECTIVES|COSTRAINTS|FUNCTTIONS|
+|--|--------------------------------------|--------------------------------------------|-----------|----------|----------|
+|1|What kind of tune it can produce?|It produces melodies tune.|-----------|----------|YES|
+|2 |How much the bot should cost?	  |Its cost should be less than 5,000/-        |-----------|YES       |----------|
+|3 |How much instrument it can play ?     |Only one	                               |-----------|YES       |----------|
+|4 |How should  the bot operate?	  |Works on program commands                   |-----------|----------|YES       |
+|5 |What are the features expected?       |Bot is movable and capable of producing tune|-----------|----------|YES       |
+|6 |What are the materials to be used?    |Parts should be reusable and rust resistant |YES	   |----------|----------|
+|7 |Is the bot portable?                  |It is  portable.	                       |YES	   |----------|----------|
+|8 |From which source the bot will work on|A bot will work on the ac power supply      |YES        |----------|----------|
+|9 |What should be the size of the bot?	  |60cm*40cm*40cm                              |-----------|YES       |----------|
+|10|How is the working of robot?	  |Robot is totally automated	               |-----------|----------|YES       |
+|11|What is the weight of the bot?	  |Its around 500 grams.                       |-----------|YES	      |----------|
+|12|For how long it can play music tunes? |Maximum upto 2 min	                       |-----------|YES	      |----------|
+|13|How many songs it can play?           |System dependent                            |-----------|YES       |----------|
 
 
 Objectives:
