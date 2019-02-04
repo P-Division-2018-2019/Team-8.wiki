@@ -32,3 +32,5 @@
 |7 |bread board     |distribution of charge     | https://youtu.be/2G_3oeC2QGY               |
 
 [video 1](https://www.youtube.com/watch?v=ditS0a28Sko)
+
+### Videos are referre from the yotube
