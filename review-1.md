@@ -43,18 +43,14 @@ FUNCTIONS:
 5)	It can also be controlled by Bluetooth.
 
 Pair with composition:
-****	Affordable	Reusable	User friendly	Portable	Ac power
-Consumption	TT	
-Affordable	****	 0	 1	 1	1	3	
-Reusable	 1	****	0	1	 1	3	
-User friendly	
-1	
-0	
-****	
-0	
-1	2	
-Portable	1	1	1	0	0	3	
-AC power consumption	1	0	0	1	****	2	
+
+|**********   |Affordable |Reusable |User friendly |Portable |Ac power Consumption |TT |
+|-----------  |---------- |---------|------------- |---------|---------------------|---|	
+|Affordable   |********** | 0	    |  1           |	1    |	1    	           |3  |
+|Reusable     | 1	  |****     |	0	   |   1     |   1	           | 3 |
+|User friendly|	1         |0        |*****         | 0       |1                    |2  |	
+|Portable     |	1         |	1   |	1          |	0    |	0                  |3  |	
+|AC power consumption|	1 |0        |	0          | 	1    |	****               |2  |	
 							
 
 Priority of the objectives:
