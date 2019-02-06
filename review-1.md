@@ -3,7 +3,7 @@
 Need statement: “MUSICAL BOT”
 Template for problem solving:
 
-|SI|	   QUESTIONS                      | ANSWERS                                    | OBJECTIVES|COSTRAINTS|FUNCTTIONS|
+|SI|	   QUESTIONS                      | ANSWERS                                    | OBJECTIVES|CONSTRAINTS|FUNCTIONS|
 |--|--------------------------------------|--------------------------------------------|-----------|----------|----------|
 |1|What kind of tune it can produce?|It produces melodies tune.|-----------|----------|YES|
 |2 |How much the bot should cost?	  |Its cost should be less than 5,000/-        |-----------|YES       |----------|
@@ -25,10 +25,10 @@ Objectives:
 2)	User friendly.
 3)	Parts are reusable and rust resistant
 4)	Works with Ac power.
-5)	portable
+5)	Portable.
 
 
-Constrains:
+Constraints:
 1)	Cost is less than 3,000/-
 2)	Size must be 60*40*40cm.
 3)	It can play only one instrument.
@@ -38,7 +38,7 @@ Constrains:
 FUNCTIONS:
 1)	It is automated.
 2)	Music will be melodies.
-3)	All the tunes are instructed through program commands
+3)	All the tunes are instructed through program commands.
 4)	It can display the song name.
 5)	It can also be controlled by Bluetooth.
 
@@ -55,22 +55,22 @@ Pair with composition:
 
 Priority of the objectives:
 1)	Affordable
-2)	reusable
-3)	portable
+2)	Reusable
+3)	Portable
 4)	User friendly
 5)	Ac power consumption
 
 
 Problem Definition 1.1:
-“Design a musical bot whichis affordable. It can be designed such that   it is also portable so  that we can easily carry it  anywhere . Parts of the machine are reusable  and it is rust resistant . It is user friendly. It consumes Ac  power to work.
+“Design a musical bot which is affordable. It can be designed such that it is also portable so that we can easily carry it  anywhere.Parts of the machine are reusable  and it is rust resistant . It is user friendly. It consumes Ac  power to work.
 
 
-
+ 
 Problem Definition 1.2:
-“Design a musical bot which is affordable. It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .It is user friendly. It consumes less power. The cost of the robot is less than Rs 3,000/-. The weight of the bot Is about 500gms. It can play only one   instrument at a time and it is able to tune music by program commands. ”
+“Design a musical bot which is affordable. It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .It is user friendly. It consumes less power. The cost of the robot is less than Rs 3,000/-. The weight of the bot Is about 500gms. It can play only one instrument at a time and it is able to tune music by program commands.”
 
 
 
 Problem Definition 1.3:
 
-“Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .it is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60*40*40 cms in size. It can play only one instrument at a time and  it should be able to play  the music which are instructed by program commands .It can also automated and play music according to programs. Music will be melodies. Displays the song name and it can also be controlled through Bluetooth. 
+“Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .It is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60*40*40 cms in size. It can play only one instrument at a time and  it should be able to play  the music which are instructed by program commands .It can also automated and play music according to programs. Music will be melodies. Displays the song name and it can also be controlled through Bluetooth. 
