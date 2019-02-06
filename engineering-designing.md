@@ -11,15 +11,15 @@
 #  Problem statement:
 ###  For an upcoming event in KLETECH there is need for a robot which can play musical instruments to entertain audience and which can also reduces the work of the man .
 
-# Musical robot (Jalatarang) 
+# Musical robot (Jaltarang) 
 ### 1) We have searched through internet, youtube videos, online sites and collect information about following products.
 
 ### 2)We have searched some of the solutions like:
                 1) Arduino- Drum- man
                 2)Arduino-controlled-robotic-xylophone
                 3)Arduino-controlled-robotic-piano
-                4)Arduino-controlled-robotic-jalatarang
-### But we have selected Arduino-controlled-robotic-jalatarang as our project.
+                4)Arduino-controlled-robotic-jaltarang
+### But we have selected Arduino-controlled-robotic-jaltarang as our project.
 
 |SI| Components used| working principle         | links          | 
 |-|----------------|---------------------------|------          |                
@@ -33,4 +33,9 @@
 
 [video 1](https://www.youtube.com/watch?v=ditS0a28Sko)
 
-### Videos are referre from the yotube
+### Videos are referred from the youtube
+### 6) Links:
+##  https://youtu.be/BhNcjLy5CeA
+##  https://youtu.be/x_3iSuoyfi8
+##  https://youtu.be/f2fU96h-PEs
+## https://youtu.be/qaVbyNWdOpU
