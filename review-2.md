@@ -10,4 +10,7 @@
 
 # MORPOLOGICAL CHART
 |SI.NO |FUNCTIONS |MEAN 1 |MEAN 2 |MEAN 3|MEAN 4|
-|------|----------|-------|-------|------|------| 
+|------|----------|-------|-------|------|------|
+|2|Display song name  |LCD       |mobile bluetooth       |mannually      | ---     |
+|3|melodies sound|ceramic bowls|programme commands|-----|----|
+|4|tunes instruction|apps|voice recording|programming|switches|
