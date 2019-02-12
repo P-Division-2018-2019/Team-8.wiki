@@ -7,9 +7,7 @@
    | 2.      |  data   |  controlling of motor    |
    |  3.      | LCD screen       |   Display song name      |
    
-
-![](Uploading 20190212_205322.jpg…)
-
+![](https://user-images.githubusercontent.com/46956294/52646982-d66a1b80-2f09-11e9-9b72-88d243ed154b.jpg)
    
    
 
