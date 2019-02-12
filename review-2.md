@@ -6,7 +6,9 @@
    | 1.       |  power supply      |  movement       |
    | 2.      |  data   |  controlling of motor    |
    |  3.      | LCD screen       |   Display song name      |
+   
 
+![](Uploading 20190212_205322.jpg…)
 
    
    
@@ -16,4 +18,4 @@
 |------|----------|-------|-------|------|------|
 |2|Display song name  |LCD       |mobile bluetooth       |mannually      | ---     |
 |3|melodies sound|ceramic bowls|programme commands|-----|----|
-|4|tunes instruction|apps|voice recording|programming|switches|
+|4|tunes instruction|apps|voice recording|programming|switches|456+
