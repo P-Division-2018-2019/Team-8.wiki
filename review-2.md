@@ -6,6 +6,9 @@
    | 1.       |  power supply      |  movement       |
    | 2.      |  data   |  controlling of motor    |
    |  3.      | LCD screen       |   Display song name      |
+
+
+   
    
 
 # MORPOLOGICAL CHART
