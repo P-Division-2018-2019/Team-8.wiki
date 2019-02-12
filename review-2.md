@@ -16,4 +16,6 @@
 |------|----------|-------|-------|------|------|
 |2|Display song name  |LCD       |mobile bluetooth       |mannually      | ---     |
 |3|melodies sound|ceramic bowls|programme commands|-----|----|
-|4|tunes instruction|apps|voice recording|programming|switches|456+
+|4|tunes instruction|apps|voice recording|programming|switches|
+
+![](https://user-images.githubusercontent.com/46956311/52658807-ef7ec680-2f21-11e9-8e15-b5e0841b25ec.jpg))
