@@ -18,8 +18,21 @@
 |3|melodies sound|ceramic bowls|programme commands|-----|----|
 |4|tunes instruction|apps|voice recording|programming|switches|
 
+# some designs:
+
 1.![](https://user-images.githubusercontent.com/46956311/52658807-ef7ec680-2f21-11e9-8e15-b5e0841b25ec.jpg))
+
+1.
+2.
+3.
 
 2.![](https://user-images.githubusercontent.com/46956311/52659265-ed693780-2f22-11e9-8a55-3e39fe1630d9.jpg))
 
+1.
+2.
+3.
 3.![](https://user-images.githubusercontent.com/46956311/52660077-eb07dd00-2f24-11e9-85c6-7c0be30f195e.jpg))
+
+1.
+2.
+3.
