@@ -7,8 +7,8 @@
    | 2.      |  data   |  controlling of motor    |
    |  3.      | LCD screen       |   Display song name      |
    
-![](https://user-images.githubusercontent.com/46956294/52646982-d66a1b80-2f09-11e9-9b72-88d243ed154b.jpg)
-   
+ ![](https://user-images.githubusercontent.com/46956294/52646982-d66a1b80-2f09-11e9-9b72-88d243ed154b.jpg)
+  
    
 
 # MORPOLOGICAL CHART
@@ -18,4 +18,6 @@
 |3|melodies sound|ceramic bowls|programme commands|-----|----|
 |4|tunes instruction|apps|voice recording|programming|switches|
 
-![](https://user-images.githubusercontent.com/46956311/52658807-ef7ec680-2f21-11e9-8e15-b5e0841b25ec.jpg))
+1.![](https://user-images.githubusercontent.com/46956311/52658807-ef7ec680-2f21-11e9-8e15-b5e0841b25ec.jpg))
+
+2.![](https://user-images.githubusercontent.com/46956311/52659265-ed693780-2f22-11e9-8a55-3e39fe1630d9.jpg))
