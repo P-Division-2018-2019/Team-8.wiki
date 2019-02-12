@@ -7,3 +7,7 @@
    | 2.      |  data   |  controlling of motor    |
    |  3.      | LCD screen       |   Display song name      |
    
+
+# MORPOLOGICAL CHART
+|SI.NO |FUNCTIONS |MEAN 1 |MEAN 2 |MEAN 3|MEAN 4|
+|------|----------|-------|-------|------|------| 
