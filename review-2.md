@@ -40,9 +40,9 @@
 
 1.![](https://user-images.githubusercontent.com/46956311/52658807-ef7ec680-2f21-11e9-8e15-b5e0841b25ec.jpg))
 
-1.
-2.
-3.
+1.keeping the rack- pinon setup and controlling its movements by gears.
+2.The wooden sticks movements is controlled by servo motors.
+3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
 
 2.![](https://user-images.githubusercontent.com/46956311/52659265-ed693780-2f22-11e9-8a55-3e39fe1630d9.jpg))
 
