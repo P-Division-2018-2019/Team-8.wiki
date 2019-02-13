@@ -19,7 +19,7 @@
 
   
    
-
+![](https://user-images.githubusercontent.com/46956641/52698143-e250ee80-2f98-11e9-82de-41e8d7d1a761.jpg)
 # MORPOLOGICAL CHART
 |SI.NO |FUNCTIONS |MEAN 1 |MEAN 2 |MEAN 3|MEAN 4|
 |------|----------|-------|-------|------|------|
