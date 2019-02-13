@@ -1,13 +1,22 @@
 # Problem Definition
 ### “Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .it is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60*40*40 cms in size. It can play only one instrument at a time and  it should be able to play  the music which are instructed by program commands .It can also automated and play music .
 
+
+
+
    | Sn.no | inputs | outputs |
    |--------|--------|---------|
    | 1.       |  power supply      |  movement       |
    | 2.      |  data   |  controlling of motor    |
    |  3.      | LCD screen       |   Display song name      |
+
+
+
    
  ![](https://user-images.githubusercontent.com/46956294/52646982-d66a1b80-2f09-11e9-9b72-88d243ed154b.jpg)
+
+
+
   
    
 
@@ -18,6 +27,13 @@
 |2|movement of object |step rotation |static |uniform |----|
 |3|tunes instruction |apps |voice recording | programming |switches|
 |4|source of power |battery |electricity |solar cell |
+
+
+
+
+
+
+
 
 
 # some designs:
