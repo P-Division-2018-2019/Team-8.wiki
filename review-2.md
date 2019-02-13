@@ -14,9 +14,11 @@
 # MORPOLOGICAL CHART
 |SI.NO |FUNCTIONS |MEAN 1 |MEAN 2 |MEAN 3|MEAN 4|
 |------|----------|-------|-------|------|------|
-|2|Display song name  |LCD       |mobile bluetooth       |mannually      | ---     |
-|3|melodies sound|ceramic bowls|programme commands|-----|----|
-|4|tunes instruction|apps|voice recording|programming|switches|
+|1|Display song name  |LCD       |mobile bluetooth       |mannually      | ---     |
+|2|movement of object |step rotation |static |uniform |----|
+|3|tunes instruction |apps |voice recording | programming |switches|
+|4|source of power |battery |electricity |solar cell |
+
 
 # some designs:
 
