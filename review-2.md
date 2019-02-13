@@ -38,8 +38,7 @@
 
 # some designs:
 
-1.![](https://user-images.githubusercontent.com/46956311/52658807-ef7ec680-2f21-11e9-8e15-b5e0841b25ec.jpg))
-
+1.![](https://user-images.githubusercontent.com/46956641/52700577-475b1300-2f9e-11e9-9699-a4f2e843aebf.jpg)
 # 1.keeping the rack- pinon setup in semicircle and controlling its movements by gears.
 # 2.The wooden sticks movements is controlled by servo motors.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
