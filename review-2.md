@@ -40,19 +40,20 @@
 
 1.![](https://user-images.githubusercontent.com/46956311/52658807-ef7ec680-2f21-11e9-8e15-b5e0841b25ec.jpg))
 
-# 1.keeping the rack- pinon setup and controlling its movements by gears.
+# 1.keeping the rack- pinon setup in semicircle and controlling its movements by gears.
 # 2.The wooden sticks movements is controlled by servo motors.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
 
 2.![](https://user-images.githubusercontent.com/46956311/52659265-ed693780-2f22-11e9-8a55-3e39fe1630d9.jpg))
 
-# 1.keeping the rack-pinon setup and controlling its movements by gears.
+# 1.keeping the rack-pinon setup in semicircle and controlling its movements by gears.
 # 2.The wooden sticks movements is controlled by stepper motors.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
 
 
 3.![](https://user-images.githubusercontent.com/46956311/52660077-eb07dd00-2f24-11e9-85c6-7c0be30f195e.jpg))
 
-1.
-2.
-3.
+
+# 1.Keeping the rack-pinon setup in circle and controlling by gears.
+# 2.The wooden stick setup will be static only sticks will move by the help of servo motor.
+# 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
