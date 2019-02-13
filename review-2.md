@@ -1,5 +1,5 @@
 # Problem Definition
-### “Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .it is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60*40*40 cms in size. It can play only one instrument at a time and  it should be able to play  the music which are instructed by program commands .It can also automated and play music .
+### “Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .it is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60-40-40 cms in size. It can play only one instrument at a time and  it should be able to play  the music which are instructed by program commands .It can also automated and play music .
 
 
 
@@ -16,8 +16,7 @@
  ![](https://user-images.githubusercontent.com/46956294/52646982-d66a1b80-2f09-11e9-9b72-88d243ed154b.jpg)
 
 # FUNCTIONAL TREE
-![](https://user-images.githubusercontent.com/46956311/52698487-8dfa3e80-2f99-11e9-841e-c631fdfa2a38.jpg))
-  
+![](https://user-images.githubusercontent.com/46956641/52703830-3d88de00-2fa5-11e9-9493-20178bacad3f.jpg)  
  # GLASS BOX
 ![](https://user-images.githubusercontent.com/46956641/52698143-e250ee80-2f98-11e9-82de-41e8d7d1a761.jpg)
 # MORPOLOGICAL CHART
