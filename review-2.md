@@ -56,3 +56,5 @@
 # 1.Keeping the rack-pinon setup in circle and controlling by gears.
 # 2.The wooden stick setup will be static only sticks will move by the help of servo motor.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
+
+4.![](https://user-images.githubusercontent.com/46956641/52701180-a2413a00-2f9f-11e9-93a3-f2c9f75be73d.jpg)
