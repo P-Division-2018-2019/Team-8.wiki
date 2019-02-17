@@ -41,8 +41,7 @@
 # 1.keeping the rack- pinon setup in semicircle and controlling its movements by gears.
 # 2.The wooden sticks setup  will be static only wooden sticks will move.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
-
-2.![](https://user-images.githubusercontent.com/46956311/52659265-ed693780-2f22-11e9-8a55-3e39fe1630d9.jpg))
+))
 
 # 1.keeping the bowls will be setup in semicircle which is static.
 # 2.The wooden sticks setup movements is controlled by stepper motors and wooden sticks will  move.
