@@ -42,7 +42,7 @@
 # 2.The wooden sticks setup  will be static only wooden sticks will move.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls.
 ))
-
+2.
 # 1.keeping the bowls will be setup in semicircle which is static.
 # 2.The wooden sticks setup movements is controlled by stepper motors and wooden sticks will  move.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls to produce melodies tunes.
