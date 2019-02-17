@@ -16,8 +16,7 @@
 ![](https://user-images.githubusercontent.com/46956311/52913033-a347d380-32df-11e9-9b55-76a3d542c7e1.PNG)
 
 # FUNCTIONAL TREE
-![](https://user-images.githubusercontent.com/46956641/52703830-3d88de00-2fa5-11e9-9493-20178bacad3f.jpg)  
- # GLASS BOX
+![](https://user-images.githubusercontent.com/46956311/52915395-97690b00-32f9-11e9-97fc-8fa1265c620b.PNG)
 ![](https://user-images.githubusercontent.com/46956641/52698143-e250ee80-2f98-11e9-82de-41e8d7d1a761.jpg)
 # MORPOLOGICAL CHART
 |SI.NO |FUNCTIONS |MEAN 1 |MEAN 2 |MEAN 3|MEAN 4|
