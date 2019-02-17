@@ -13,7 +13,7 @@
 
 
    # BLACK BOX
- ![](https://user-images.githubusercontent.com/46956294/52646982-d66a1b80-2f09-11e9-9b72-88d243ed154b.jpg)
+
 
 # FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/46956641/52703830-3d88de00-2fa5-11e9-9493-20178bacad3f.jpg)  
