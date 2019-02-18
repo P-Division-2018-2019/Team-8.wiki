@@ -1,4 +1,4 @@
-# Problem Definition
+![](https://user-images.githubusercontent.com/46956641/52955460-b8416700-33b2-11e9-9f93-e46e6ab46390.jpg)# Problem Definition
 ### “Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .it is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60-40-40 cms in size. It can play only one instrument at a time and  it should be able to play  the music which are instructed by program commands .It can also automated and play music .
 
 
@@ -54,7 +54,7 @@
 # 2.The wooden stick setup will be static only sticks will move by the help of servo motor.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls to produce melodies tunes.
 
-4.![]()
+4.![](https://user-images.githubusercontent.com/46956641/52955460-b8416700-33b2-11e9-9f93-e46e6ab46390.jpg)
 # 1.keeping the rack-pinon setup in semicircle and controlling by gears and stepper motor.
 # 2.The wooden stick setup will be in movement and only sticks will move by the help of servo motor.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls to produce melodies tunes.
