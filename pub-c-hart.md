@@ -25,3 +25,26 @@
 |+score|        |        |        |        |         |
 |-score|      |     |    |    |   |
 |Total|       |        |         |          |        |
+
+# The best concept selected is:
+
+# Justification:
+
+|Design idea No|Objectives|Score given|Justification|
+|--------------|----------|-----------|-------------|
+|    1.        |Affordable|           |             |
+|              |User friendly|         |            |
+|              |Parts are reusable and rust resistant|         |          |
+|              |portable|           |             |
+|    2.        |Affordable|              |      |
+|              |User friendly|      |      |
+|              |Parts are reusable and rust resistant|   |    |
+|  |portable|     |     |
+|    3.       |Affordable|    |     |
+|     |User friendly|   |   |
+|   |Parts are reusable and rust resistant|  |    |
+|   |portable|   |    |
+|     4.   |Affordable|  |    |
+|  |User friendly|     |     |
+|   |Parts are reusable and rust resistant|   |   |
+|   |portable|    |    |
