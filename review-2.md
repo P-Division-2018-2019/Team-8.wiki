@@ -54,7 +54,7 @@
 # 2.The wooden stick setup will be static only sticks will move by the help of servo motor.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls to produce melodies tunes.
 
-4.![](https://user-images.githubusercontent.com/46956641/52955460-b8416700-33b2-11e9-9f93-e46e6ab46390.jpg)
+4.![](https://user-images.githubusercontent.com/46956294/52957411-9c8c8f80-33b7-11e9-9676-dd9aecdb1096.jpg)
 # 1.keeping the rack-pinon setup in semicircle and controlling by gears and stepper motor.
 # 2.The wooden stick setup will be in movement and only sticks will move by the help of servo motor.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls to produce melodies tunes.
