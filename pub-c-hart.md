@@ -13,3 +13,15 @@
 |  2 |User friendly|      |
 |  3 |Parts are reusable and rust resistant|       |
 |  4 |portable|        |
+
+# pug chart
+
+|Objectives|Weightage|design idea 1|design idea 2|design idea 3|design idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Affordable|         |             |             |             |             |
+|User friendly|         |          |             |              |            |
+|Parts are reusable and rust resistant|     |    |    |    |        |
+|portable|        |        |        |      |    |
+|+score|        |        |        |        |         |
+|-score|      |     |    |    |   |
+|Total|       |        |         |          |        |
