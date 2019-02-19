@@ -59,4 +59,7 @@
 
 
 # selected design: Concept 2
-### According to the PUGH chart .Design 2 scores the highest and best among 4 designs, so design 2 is selected.  
+### According to the PUGH chart .Design 2 scores the highest and best among 4 designs, so design 2 is selected. 
+
+
+![](https://user-images.githubusercontent.com/46956294/53023986-3a4d9080-3484-11e9-9d5e-1fa7997ccffd.jpg) 
