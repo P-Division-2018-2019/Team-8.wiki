@@ -38,9 +38,10 @@ Constraints:
 FUNCTIONS:
 1)	It is automated.
 2)	Music will be melodies.
-3)	All the tunes are instructed through program commands.
+3)	The movement of arms of bot must be sync with tunes .
 4)	It can display the song name.
 5)	It can also be controlled by Bluetooth.
+6)      The bot should able to hold the sticks.
 
 Pair with composition:
 
@@ -73,4 +74,4 @@ Problem Definition 1.2:
 
 Problem Definition 1.3:
 
-“Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .It is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60*40*40 cms in size. It can play only one instrument at a time and  it should be able to play  the music which are instructed by program commands .It can also automated and play music according to programs. Music will be melodies. Displays the song name and it can also be controlled through Bluetooth. 
+“Design a musical bot such that it is affordable .It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .It is user friendly .It consumes Ac power. Designed robot must cost less than Rs3,000/- and bot should weighs about 500gms. Robot is upto 60*40*40 cms in size. It can play only one instrument  and  it should be able to play  the music which are instructed by program commands .It can also automated and play music according to programs and the movement of arms must sync with the tunes. Music will be melodies. Displays the song name and it can also be controlled through Bluetooth.The bot should be able to hold the sticks .
