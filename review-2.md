@@ -8,7 +8,7 @@
    |--------|--------|---------|
    | 1.       |  power supply      |  movement       |
    | 2.      |  data   |  controlling of motor    |
-   |  3.      |     |       |
+   |       |     |       |
 
 
 
