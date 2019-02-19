@@ -56,3 +56,7 @@
 |  |User friendly|     |     |
 |   |Parts are reusable and rust resistant|   |   |
 |   |portable|    |    |
+
+
+# selected design: Concept 2
+### According to the PUGH chart .Design 2 scores the highest and best among 4 designs, so design 2 is selected.  
