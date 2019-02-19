@@ -24,7 +24,7 @@ Objectives:
 1)	Affordable.
 2)	User friendly.
 3)	Parts are reusable and rust resistant
-4)	Works with Ac power.
+4)      safety.
 5)	Portable.
 
 
@@ -51,24 +51,24 @@ Pair with composition:
 |Reusable     | 1	  |****     |	0	   |   1     |   1	           | 3 |
 |User friendly|	1         |0        |*****         | 0       |1                    |2  |	
 |Portable     |	1         |	1   |	1          |	0    |	0                  |3  |	
-|AC power consumption|	1 |0        |	0          | 	1    |	****               |2  |	
+|safety|	1 |1       |	0          | 	1    |	****               |3  |	
 							
 
 Priority of the objectives:
 1)	Affordable
-2)	Reusable
-3)	Portable
+2)	safety
+3)	reusable
 4)	User friendly
-5)	Ac power consumption
+5)	portable
 
 
 Problem Definition 1.1:
-“Design a musical bot which is affordable. It can be designed such that it is also portable so that we can easily carry it  anywhere.Parts of the machine are reusable  and it is rust resistant . It is user friendly. It consumes Ac  power to work.
+“Design a musical bot which is affordable. It can be designed such that it is also portable so that we can easily carry it  anywhere.Parts of the machine are reusable  and it is rust resistant . It is user friendly. It must be safety .
 
 
  
 Problem Definition 1.2:
-“Design a musical bot which is affordable. It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .It is user friendly. It consumes less power. The cost of the robot is less than Rs 3,000/-. The weight of the bot Is about 500gms. It can play only one instrument at a time and it is able to tune music by program commands.”
+“Design a musical bot which is affordable. It can be designed such that it is  portable so we can easily  carry it .Parts of the machine can be reused  and is rust resistant .It is user friendly. It consumes less power and it must be safe. The cost of the robot is less than Rs 3,000/-. The weight of the bot Is about 500gms. It can play only one instrument at a time and it is able to tune music by program commands.”
 
 
 
