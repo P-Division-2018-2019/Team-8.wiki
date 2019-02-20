@@ -55,8 +55,8 @@
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls to produce melodies tunes.
 
 4.![](https://user-images.githubusercontent.com/46956294/52957411-9c8c8f80-33b7-11e9-9676-dd9aecdb1096.jpg)
-# 1.keeping the rack-pinon setup in semicircle and controlling by gears and stepper motor.
-# 2.The wooden stick setup will be in movement and only sticks will move by the help of servo motor.
+# 1.Placing the cups alternatively and a stick in between them which exhibits to and fro motion.
+# 2.The wooden stick movements are controlled by  servo motor.
 # 3.Giving the instructions through program commands to the motors which helps in striking the edges of the bowls to produce melodies tunes.
 
 
