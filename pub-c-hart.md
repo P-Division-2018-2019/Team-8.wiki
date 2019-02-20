@@ -15,17 +15,17 @@
 |  1 |Affordable|  8       |
 |  2 |User friendly| 7     |
 |  3 |Parts are reusable and rust resistant|   7    |
-|  4 |portable|   6     |
+|  4 |portable|   5   |
 
 # pug chart
 
 |Objectives|Weightage|design idea 1|design idea 2|design idea 3|design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|safety|      |     |     |    |    |   |
-|Affordable|         |             |             |             |             |
-|User friendly|         |          |             |              |            |
-|Parts are reusable and rust resistant|     |    |    |    |        |
-|portable|        |        |        |      |    |
+|safety|    9  |     |     |    |    |   |
+|Affordable|     8    |             |             |             |             |
+|User friendly|   7      |          |             |              |            |
+|Parts are reusable and rust resistant| 7     |    |    |    |        |
+|portable|    5    |        |        |      |    |
 |+score|        |        |        |        |         |
 |-score|      |     |    |    |   |
 |Total|       |        |         |          |        |
