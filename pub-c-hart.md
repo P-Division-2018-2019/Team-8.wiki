@@ -71,6 +71,8 @@
 | 3 |Data Authentication   |
 | 4 |Playing Jaltarang   |
 
+# functional tree vs component hierarchy
+
 # sub system 1
 |        |sub system 2 | sub system 3 | sub system 4|
 |--------|-------------|--------------|-------------|
