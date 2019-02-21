@@ -74,10 +74,42 @@
 # sub system 1
 |        |sub system 2 | sub system 3 | sub system 4|
 |--------|-------------|--------------|-------------|
-| | | | |
-| | | | |
-| | | | |
+|Energy interaction | | | |
+| Data interaction| | | |
+|Material interaction | | | |
+|spatial interaction| | | | |
 
 # explaination:
 
-|      | sub system 2 | sub system 3 |
+|      | sub system 1 | sub system 3 | sub system 4|
+
+|Energy interaction| |  |  |
+|data interaction| | | |
+|Material interaction| | | |
+|Spatial interaction| | | |
+
+# explaination:
+
+# sub system 3
+|      | sub system 1 | sub system 2 | sub system 4|
+
+|Energy interaction| |  |  |
+|data interaction| | | |
+|Material interaction| | | |
+|Spatial interaction| | | |
+
+# Explaination:
+
+
+# sub system 4
+|      | sub system 1 | sub system 3 | sub system 4|
+
+|Energy interaction| |  |  |
+|data interaction| | | |
+|Material interaction| | | |
+|Spatial interaction| | | |
+
+# explaination
+
+
+
