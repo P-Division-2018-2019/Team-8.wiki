@@ -36,26 +36,26 @@
 
 |Design idea No|Objectives|Score given|Justification|
 |--------------|----------|-----------|-------------|
-|1. |safety | | | |
-|            |Affordable|           |             |
-|              |User friendly|         |            |
-|              |Parts are reusable and rust resistant|         |          |
-|              |portable|           |             |
-| 2.|safety| | | 
-|            |Affordable|              |      |
-|              |User friendly|      |      |
-|              |Parts are reusable and rust resistant|   |    |
-|  |portable|     |     |
-|3.|safety| | | |
-|           |Affordable|    |     |
-|     |User friendly|   |   |
-|   |Parts are reusable and rust resistant|  |    |
-|   |portable|   |    |
-|4.|safety| | | |
-|        |Affordable|  |    |
-|  |User friendly|     |     |
-|   |Parts are reusable and rust resistant|   |   |
-|   |portable|    |    |
+|1. |safety | -9| | |
+|            |Affordable| +8          |             |
+|              |User friendly|  -14       |            |
+|              |Parts are reusable and rust resistant|   +7      |          |
+|              |portable|   -5        |             |
+| 2.|safety|+9 | | 
+|            |Affordable|   +16           |      |
+|              |User friendly|   +7   |      |
+|              |Parts are reusable and rust resistant|  +7 |    |
+|  |portable|  +5   |     |
+|3.|safety|-18 | | |
+|           |Affordable| -8   |     |
+|     |User friendly| -14  |   |
+|   |Parts are reusable and rust resistant| -7 |    |
+|   |portable| +5  |    |
+|4.|safety|-18 | | |
+|        |Affordable| +8 |    |
+|  |User friendly|    -7 |     |
+|   |Parts are reusable and rust resistant|  +7 |   |
+|   |portable| +5   |    |
 
 
 # selected design: Concept 2
