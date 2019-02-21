@@ -38,24 +38,24 @@
 |--------------|----------|-----------|-------------|
 |1. |safety | -9|Because the water in the bowl gets disturbed and fall on the setup |
 |            |Affordable| +8          |The equipment's used are cheap              |
-|              |User friendly|  -14       |            |
-|              |Parts are reusable and rust resistant|   +7      |          |
-|              |portable|   -5        |             |
+|              |User friendly|  -14       |May be a little difficult to handle the bowls setup            |
+|              |Parts are reusable and rust resistant|   +7      |As the materials used are standard           |
+|              |portable|   -5        |The bowls setup will be a little heavy             |
 | 2.|safety|+9 | | 
-|            |Affordable|   +16           |      |
-|              |User friendly|   +7   |      |
-|              |Parts are reusable and rust resistant|  +7 |    |
-|  |portable|  +5   |     |
-|3.|safety|-18 | | |
-|           |Affordable| -8   |     |
-|     |User friendly| -14  |   |
-|   |Parts are reusable and rust resistant| -7 |    |
-|   |portable| +5  |    |
-|4.|safety|-18 | | |
-|        |Affordable| +8 |    |
-|  |User friendly|    -7 |     |
-|   |Parts are reusable and rust resistant|  +7 |   |
-|   |portable| +5   |    |
+|            |Affordable|   +16           |The equipment's are of low cost       |
+|              |User friendly|   +7   |Will be easy to handle       |
+|              |Parts are reusable and rust resistant|  +7 |Standard materials are being used    |
+|  |portable|  +5   |Easy to carry as the bowls setup will be static     |
+|3.|safety|Dattum | | 
+|           |Affordable| Dattum   |     |
+|     |User friendly| Dattum  |   |
+|   |Parts are reusable and rust resistant| Dattum |    |
+|   |portable| Dattum  |    |
+|4.|safety|-18 | Due to excessive to and fro motion the bowls may break |
+|        |Affordable| +8 |Used materials of lowcost    |
+|  |User friendly|    -7 |As it is difficult to manage the three stick's movements and bowls safety      |
+|   |Parts are reusable and rust resistant|  +7 |As we are using standard materials    |
+|   |portable| -5   |As the setup will be very heavy to carry    |
 
 
 # selected design: Concept 2
