@@ -36,7 +36,7 @@
 
 |Design idea No|Objectives|Score given|Justification|
 |--------------|----------|-----------|-------------|
-|1. |safety | -9| | |
+|1. |safety | -9| |Because the water in the bowl gets disturbed and fall on the setup |
 |            |Affordable| +8          |             |
 |              |User friendly|  -14       |            |
 |              |Parts are reusable and rust resistant|   +7      |          |
