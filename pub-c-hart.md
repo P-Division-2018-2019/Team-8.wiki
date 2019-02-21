@@ -62,3 +62,22 @@
 
 
 ![](https://user-images.githubusercontent.com/46956294/53023986-3a4d9080-3484-11e9-9d5e-1fa7997ccffd.jpg) 
+
+# Identified sub system lists:
+|sl.no |sub system name |
+|------|----------------|
+| 1 | Holding  |
+| 2 |Displaying   | 
+| 3 |Data Authentication   |
+| 4 |Playing Jaltarang   |
+
+# sub system 1
+|        |sub system 2 | sub system 3 | sub system 4|
+|--------|-------------|--------------|-------------|
+| | | | |
+| | | | |
+| | | | |
+
+# explaination:
+
+|      | sub system 2 | sub system 3 |
