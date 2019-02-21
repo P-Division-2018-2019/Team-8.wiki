@@ -21,14 +21,14 @@
 
 |Objectives|Weightage|design idea 1|design idea 2|design idea 3|design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|safety|    9  |  -   |   +  |  --  | --   |   |
-|Affordable|     8    |    +         |   ++          |    -         |     +        |
-|User friendly|   7      |  --        |      +       |    --          |   -         |
-|Parts are reusable and rust resistant| 7     | +   | +   | -    |  +      |
-|portable|    5    |  -      |   +     |   +   | +   |
-|+score|        | 15       |  44      |   5     |     20    |
-|-score|      |  -28   |  0  | -47   | -25  |
-|Total|       |   -13     |  44       |   -42      |   -5     |
+|safety|    9  |  -   |   +  |  Dattum  | --   |   |
+|Affordable|     8    |    +         |   ++          |    Dattum          |     +        |
+|User friendly|   7      |  --        |      +       |    Dattum      |   -         |
+|Parts are reusable and rust resistant| 7     | +   | +   | Dattum |  +      |
+|portable|    5    |  -      |   +     |   Dattum   | +   |
+|+score|        | 15       |  44      |   Dattum      |     20    |
+|-score|      |  -28   |  0  | Dattum   | -25  |
+|Total|       |   -13     |  44       |   Dattum       |   -5     |
 
 # The best concept selected is:
 
