@@ -1,12 +1,11 @@
 # below are the identified and prioritised objectives.
        
 
-     1.Affordable.
-     2.User friendly.
-     3.Parts are reusable and rust resistant.
-     4.portable.
-     5.safety
-
+     1.Safety.
+     2.Affordable.
+     3.User friendly. 
+     4.Parts are reusable and rust resistant.
+     5.Portable.
 # Assign weightage for the stated objectives.
 
 |S.NO|Objectives|Weightage|
@@ -17,7 +16,7 @@
 |  3 |Parts are reusable and rust resistant|   7    |
 |  4 |portable|   5   |
 
-# pug chart
+# PUGH Chart
 
 |Objectives|Weightage|design idea 1|design idea 2|design idea 3|design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
