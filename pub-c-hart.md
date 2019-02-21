@@ -82,7 +82,7 @@
 # explaination:
 
 |      | sub system 1 | sub system 3 | sub system 4|
-
+|------|--------------|--------------|-------------|
 |Energy interaction| |  |  |
 |data interaction| | | |
 |Material interaction| | | |
@@ -92,7 +92,7 @@
 
 # sub system 3
 |      | sub system 1 | sub system 2 | sub system 4|
-
+|------|--------------|--------------|-------------|
 |Energy interaction| |  |  |
 |data interaction| | | |
 |Material interaction| | | |
@@ -103,7 +103,7 @@
 
 # sub system 4
 |      | sub system 1 | sub system 3 | sub system 4|
-
+|------|--------------|--------------|-------------|
 |Energy interaction| |  |  |
 |data interaction| | | |
 |Material interaction| | | |
