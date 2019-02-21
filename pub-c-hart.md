@@ -84,7 +84,7 @@
 |      | sub system 1 | sub system 3 | sub system 4|
 |------|--------------|--------------|-------------|
 |Energy interaction|NO |NO  |NO  |
-|data interaction|NO |YES |YES |
+|data interaction| NO |NO |NO |
 |Material interaction|NO |NO |NO |
 |Spatial interaction|NO |NO |NO |
 
