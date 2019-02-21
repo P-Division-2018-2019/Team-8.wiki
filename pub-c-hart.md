@@ -74,40 +74,40 @@
 # sub system 1
 |        |sub system 2 | sub system 3 | sub system 4|
 |--------|-------------|--------------|-------------|
-|Energy interaction | | | |
-| Data interaction| | | |
-|Material interaction | | | |
-|spatial interaction| | | | |
+|Energy interaction |No |NO |YES |
+| Data interaction|YES |YES |YES |
+|Material interaction |NO |NO |NO |
+|spatial interaction|NO |NO |NO |NO |
 
 # explaination:
-
+# Sub system 2
 |      | sub system 1 | sub system 3 | sub system 4|
 |------|--------------|--------------|-------------|
-|Energy interaction| |  |  |
-|data interaction| | | |
-|Material interaction| | | |
-|Spatial interaction| | | |
+|Energy interaction|NO |NO  |NO  |
+|data interaction|NO |YES |YES |
+|Material interaction|NO |NO |NO |
+|Spatial interaction|NO |NO |NO |
 
 # explaination:
 
 # sub system 3
 |      | sub system 1 | sub system 2 | sub system 4|
 |------|--------------|--------------|-------------|
-|Energy interaction| |  |  |
-|data interaction| | | |
-|Material interaction| | | |
-|Spatial interaction| | | |
+|Energy interaction|NO |NO  |NO  |
+|data interaction|NO |YES |YES|
+|Material interaction|NO |NO |NO |
+|Spatial interaction|NO |NO |NO |
 
 # Explaination:
 
 
 # sub system 4
-|      | sub system 1 | sub system 3 | sub system 4|
+|      | sub system 1 | sub system 2 | sub system 3|
 |------|--------------|--------------|-------------|
-|Energy interaction| |  |  |
-|data interaction| | | |
-|Material interaction| | | |
-|Spatial interaction| | | |
+|Energy interaction|YES | YES |NO  |
+|data interaction|NO |NO |NO |
+|Material interaction|NO |NO |NO |
+|Spatial interaction|YES|NO |NO |
 
 # explaination
 
