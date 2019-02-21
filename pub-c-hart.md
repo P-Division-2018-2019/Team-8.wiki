@@ -73,6 +73,7 @@
 
 # functional tree vs component hierarchy
 
+![](https://user-images.githubusercontent.com/46956311/53158354-65052980-35e9-11e9-8ec0-09601821ba8b.png)
 # sub system 1
 |        |sub system 2 | sub system 3 | sub system 4|
 |--------|-------------|--------------|-------------|
