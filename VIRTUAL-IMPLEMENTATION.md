@@ -1,4 +1,4 @@
-# PLANNING
+Uu# PLANNING
 ## CIRCUIT DIAGRAM
 
 ![](https://user-images.githubusercontent.com/46956294/56564939-c71fe200-65cc-11e9-804c-a7623cfd8e28.png)
@@ -10,8 +10,3 @@
 
 # 3D MODEL
 ![](https://user-images.githubusercontent.com/46956294/57307509-561b1700-7102-11e9-8b79-2881ff429eca.png)
-# SPRINT 2
-## Circuit diagram
-![](https://github.com/P-Division-2018-2019/Team-8/issues/6#issue-441356209)
-## FLOW CHART
-![]((https://user-images.githubusercontent.com/46956311/57320669-0e55b900-711d-11e9-9bf0-9204b142ba6c.jpg))
