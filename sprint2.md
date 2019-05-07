@@ -9,17 +9,10 @@
 # Building
 The holding system is done by using 2 aluminium rod of respective length. And sticks are attached to it.
 # Testing
-After fixing sticks prog
+After fixing sticks programme is given for movement of sticks and it will hit the bowls to create the tunes.
 
 # program for servo
-/* Sweep
- by BARRAGAN <http://barraganstudio.com>
- This example code is in the public domain.
 
- modified 8 Nov 2013
- by Scott Fitzgerald
- http://www.arduino.cc/en/Tutorial/Sweep
-*/
 
 #include <Servo.h>
 
