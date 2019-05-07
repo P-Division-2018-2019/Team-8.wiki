@@ -12,3 +12,4 @@
 ![](https://user-images.githubusercontent.com/46956294/57307509-561b1700-7102-11e9-8b79-2881ff429eca.png)
 # SPRINT 2
 ## Circuit diagram
+![](](https://user-images.githubusercontent.com/46956311/57320325-4c061200-711c-11e9-9e73-c1363f118b12.jpg))
