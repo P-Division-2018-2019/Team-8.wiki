@@ -32,3 +32,4 @@ Serial.println(stepcount);
 stepcount++;
 delay(500);
 }
+# Base picture
