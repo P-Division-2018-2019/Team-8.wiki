@@ -12,6 +12,6 @@
 ![](https://user-images.githubusercontent.com/46956294/57307509-561b1700-7102-11e9-8b79-2881ff429eca.png)
 # SPRINT 2
 ## Circuit diagram
-![](](https://user-images.githubusercontent.com/46956311/57320325-4c061200-711c-11e9-9e73-c1363f118b12.jpg))
+![](https://github.com/P-Division-2018-2019/Team-8/issues/6#issue-441356209)
 ## FLOW CHART
 ![]((https://user-images.githubusercontent.com/46956311/57320669-0e55b900-711d-11e9-9bf0-9204b142ba6c.jpg))
