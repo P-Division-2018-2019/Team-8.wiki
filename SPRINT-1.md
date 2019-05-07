@@ -20,7 +20,7 @@ The base will rotate left and write according to program.
 Const int stepsforRevolution=100;
 stepper mystepper(stepsprRevolution, 8, 9, 10, 11);
 Int count=0;
-Void seyup()
+Void setup()
 {
 Serial. begin(9600);
 }
