@@ -13,3 +13,5 @@
 # SPRINT 2
 ## Circuit diagram
 ![](](https://user-images.githubusercontent.com/46956311/57320325-4c061200-711c-11e9-9e73-c1363f118b12.jpg))
+## FLOW CHART
+![]((https://user-images.githubusercontent.com/46956311/57320669-0e55b900-711d-11e9-9bf0-9204b142ba6c.jpg))
