@@ -6,6 +6,10 @@
 ![](https://user-images.githubusercontent.com/46956294/57325850-aefda600-7128-11e9-8cd6-b09f49b68470.png)
 # 3D diagram
 ![](https://user-images.githubusercontent.com/46956294/57326057-2f240b80-7129-11e9-9bfc-6606c1a0e9ad.png)
+# Building
+The holding system is done by using 2 aluminium rod of respective length. And sticks are attached to it.
+# Testing
+After fixing sticks prog
 
 # program for servo
 /* Sweep
