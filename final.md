@@ -1,6 +1,10 @@
+# Circuit diagram
 ![](https://user-images.githubusercontent.com/46956294/57326170-7ad6b500-7129-11e9-82b7-d7cb2037f0fd.png)
+# BOM
 ![](https://user-images.githubusercontent.com/46956294/57326330-e1f46980-7129-11e9-9411-381e1f86072a.png)
+# Flow chart
 ![](https://user-images.githubusercontent.com/46956294/57327228-08b39f80-712c-11e9-8d75-e53df80296ca.png)
+# FINAL MODEL
 
 ![](https://user-images.githubusercontent.com/46956294/57327078-a5297200-712b-11e9-9d7a-8f6f1bd2e796.png)
 
