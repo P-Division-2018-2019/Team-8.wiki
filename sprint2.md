@@ -4,6 +4,14 @@
 ![](https://user-images.githubusercontent.com/46956294/57326057-2f240b80-7129-11e9-9bfc-6606c1a0e9ad.png)
 
 # program for servo
+/* Sweep
+ by BARRAGAN <http://barraganstudio.com>
+ This example code is in the public domain.
+
+ modified 8 Nov 2013
+ by Scott Fitzgerald
+ http://www.arduino.cc/en/Tutorial/Sweep
+*/
 
 #include <Servo.h>
 
