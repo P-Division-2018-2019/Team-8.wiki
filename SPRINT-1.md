@@ -14,3 +14,21 @@
 The body panel was made with the acrylic sheet with laser cutting process. One stepper motor of 4kg torque is taken to rotate the base left and write.
 # TESTING
 The base will rotate left and write according to program. 
+
+# Program for stepper
+#include<stepper.h>
+Const int stepsforRevolution=100;
+stepper mystepper(stepsprRevolution, 8, 9, 10, 11);
+Int count=0;
+Void seyup()
+{
+Serial. begin(9600);
+}
+Void loop
+{
+mystepper. steo(1);
+Serial.print("steps;");
+Serial.println(stepcount);
+stepcount++;
+delay(500);
+}
