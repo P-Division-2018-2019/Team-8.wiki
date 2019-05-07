@@ -12,3 +12,5 @@
 ![](https://user-images.githubusercontent.com/46956294/57307509-561b1700-7102-11e9-8b79-2881ff429eca.png)
 # BUIDING
 The body panel was made with the acrylic sheet with laser cutting process. One stepper motor of 4kg torque is taken to rotate the base left and write.
+# TESTING
+The base will rotate left and write according to program. 
